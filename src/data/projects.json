@@ -1,5 +1,75 @@
 [
   {
+    "id": "postpartum-depression-warning-system",
+    "title": "Early Warning System for Postpartum Depression",
+    "subtitle": "Final Year Project | Machine Learning Screening Tool",
+    "desc": "An adaptive and explainable machine learning screening tool designed to help public health midwives identify mothers at risk of postpartum depression using optimized, fewer questions.",
+    "status": "In Progress",
+    "image": "/projectpics/pospatam.jpeg",
+    "tags": ["Machine Learning", "Healthcare", "Python", "React", "FastAPI"],
+    "caseStudy": {
+      "role": "Lead UX/AI Researcher & Developer",
+      "tools": ["Python", "scikit-learn", "XGBoost", "FastAPI", "React", "PostgreSQL"],
+      "highlights": [
+        "Adaptive machine learning screening algorithm based on a 766-mother dataset",
+        "Explainable AI integration using SHAP values for clinical interpretability",
+        "Designed optimized fewer-question screening flow for midwives",
+        "Mobile-first midwife dashboard with risk progression and explanations"
+      ]
+    },
+    "links": {
+      "live": "#",
+      "github": "https://github.com/Ridmi-Kaveesha/Postpartum_Depression_Early_Warning_System"
+    }
+  },
+  {
+    "id": "storyquest-children-reading-app",
+    "title": "StoryQuest",
+    "subtitle": "Children’s Reading App (UX/HCI Prototype)",
+    "desc": "An interactive Figma prototype designed for children aged 6 to 8 featuring user journeys for book discovery, guided reading, and a gamified quiz with rewards, grounded in academic child-friendly interaction principles.",
+    "status": "Completed",
+    "image": "/projectpics/reading.jpeg",
+    "tags": ["UX Research", "HCI Prototype", "Figma", "Child-Friendly UI"],
+    "caseStudy": {
+      "role": "UX / HCI Designer",
+      "tools": ["Figma", "Wireframing", "Prototyping", "User Research"],
+      "highlights": [
+        "Three distinct interactive journeys: book discovery, guided reading, and quiz rewards",
+        "Applied Norman's Principles and 8 academic sources to child interaction guidelines",
+        "Integrated child-friendly features: audio read-aloud controls, large text, visual feedback",
+        "Planned and structured moderated usability study protocol"
+      ]
+    },
+    "links": {
+      "live": "https://www.figma.com/design/HY75rYmBEObVN4sT8mpwHv/HCI?node-id=0-1&p=f&t=oOC7SYmNheJmGQ82-0",
+      "github": "https://github.com/Ridmi-Kaveesha/StoryQuest_UX_Prototype"
+    }
+  },
+  {
+    "id": "unicef-uk-cms-prototype",
+    "title": "UNICEF UK CMS Prototype",
+    "subtitle": "Charity Website Prototype & CMS Evaluation",
+    "desc": "A comprehensive five-page charity website prototype with volunteer sign-up and supporter enquiry flows, complemented by an extensive CMS comparative evaluation and SEO strategy.",
+    "status": "Completed",
+    "image": "/projectpics/unicef.jpeg",
+    "tags": ["WordPress", "CMS Prototype", "UX Design", "SEO Strategy"],
+    "caseStudy": {
+      "role": "Web Developer & CMS Analyst",
+      "tools": ["WordPress.com", "Jetpack Forms", "Block Editor", "Secondary Research"],
+      "highlights": [
+        "Built five-page UNICEF UK prototype with volunteer and supporter workflows",
+        "Implemented secure web forms with automated email notification routing",
+        "Comparative 6-criteria research matrix for SharePoint, Drupal, Joomla, and WordPress",
+        "Developed comprehensive SEO strategy and CMS recommendation report"
+      ]
+    },
+    "links": {
+      "live": "https://unicefukicm.wordpress.com/",
+      "github": "https://github.com/Ridmi-Kaveesha/UNICEF_UK_CMS_Prototype"
+    }
+  },
+  
+  {
     "id": "handicraft-ecommerce",
     "title": "Handicraft",
     "subtitle": "E-commerce Full-Stack Website",
@@ -28,7 +98,7 @@
     "title": "TravLanaka",
     "subtitle": "Travel Package Booking Website",
     "desc": "Currently developing a travel package booking platform where customers can view tour packages, select their preferred option, and proceed with online payment.",
-    "status": "Ongoing",
+    "status": "Completed",
     "image": "/projectpics/travel.png",
     "tags": ["Web App", "Booking", "Payments"],
     "caseStudy": {
